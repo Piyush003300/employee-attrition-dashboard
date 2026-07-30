@@ -6,7 +6,7 @@ and tenure. Built with a clean, consistent visual theme and interactive
 department-level filtering to support data-driven retention decisions.
 
 ## 📊 Dashboard Preview
-![Dashboard Screenshot](screenshot.png)
+![Dashboard Screenshot](screenshot1.png)
 
 ## 🔍 Key Insights
 - Overall attrition rate: 16.1%
@@ -30,4 +30,4 @@ department-level filtering to support data-driven retention decisions.
 - Multi-chart breakdown: education, salary bands, job level, tenure, promotion history, and age group
 
 ## 🔗 Connect
-Feel free to check out my [portfolio](your-portfolio-link) for more projects.
+Feel free to check out my [portfolio]([your-portfolio-link](https://piyush-portfolio-one.vercel.app/)) for more projects.
