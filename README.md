@@ -30,4 +30,4 @@ department-level filtering to support data-driven retention decisions.
 - Multi-chart breakdown: education, salary bands, job level, tenure, promotion history, and age group
 
 ## 🔗 Connect
-Feel free to check out my [portfolio]([your-portfolio-link](https://piyush-portfolio-one.vercel.app/)) for more projects.
+Feel free to check out my [portfolio](https://piyush-portfolio-one.vercel.app/) for more projects.
